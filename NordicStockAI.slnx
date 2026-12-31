@@ -1,5 +1,15 @@
 <Solution>
   <Folder Name="/src/">
-    <File Path="HAFTA-01.md" />
+    <Project Path="src/NordicStock.Api/NordicStock.Api.csproj" Id="43a34415-b4d3-4b3f-b8b6-8e43affc01dc" />
+  </Folder>
+  <Folder Name="/src/docs/">
+    <File Path="src/docs/HAFTA-01.md" />
+  </Folder>
+  <Folder Name="/src/modules/" />
+  <Folder Name="/src/modules/Catalog/" />
+  <Folder Name="/src/shared/" />
+  <Folder Name="/tests/">
+    <Project Path="tests/NordicStock.IntegrationTests/NordicStock.IntegrationTests.csproj" Id="bdfd7f58-dae1-4d3b-a9ef-020d92f23f3c" />
+    <Project Path="tests/NordicStock.UnitTests/NordicStock.UnitTests.csproj" Id="848deba8-37fa-4d0f-8e04-eacfa3ed6f4a" />
   </Folder>
 </Solution>
